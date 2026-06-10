@@ -18,6 +18,7 @@ test.describe.serial("Check registration functionality", () => {
     test('Register with mandatory data', async ({ page }) => {
 
         let app = new AppPages(page);
+        
 
         await app.homePage.navigateToRegisterPage();
         logger.info('Navigated to register page');

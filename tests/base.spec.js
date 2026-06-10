@@ -10,6 +10,7 @@ test.beforeEach(async ({ page }) => {
 });
 
 test.afterEach(async ({ page }) => {
+    
     logger.info('Test Ends');
 });
 
