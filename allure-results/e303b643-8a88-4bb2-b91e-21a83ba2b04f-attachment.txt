@@ -1,0 +1,5 @@
+2026-06-03T09:22:02.771Z [INFO] : Test Starts
+2026-06-03T09:22:05.176Z [INFO] : Navigated to login page
+2026-06-03T09:22:05.176Z [INFO] : Attempting login with valid credentials
+2026-06-03T09:22:06.914Z [INFO] : Login successful, navigated to account page
+2026-06-03T09:22:06.917Z [INFO] : Test Ends

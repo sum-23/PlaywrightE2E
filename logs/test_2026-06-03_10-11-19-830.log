@@ -1,0 +1,43 @@
+2026-06-03T10:11:20.770Z [INFO] : Test Starts
+2026-06-03T10:11:22.304Z [INFO] : Navigated to demo page
+2026-06-03T10:11:22.360Z [INFO] : URL is correct
+2026-06-03T10:11:22.363Z [INFO] : Test Ends
+2026-06-03T10:11:23.536Z [INFO] : Test Starts
+2026-06-03T10:11:24.709Z [INFO] : Navigated to demo page
+2026-06-03T10:11:24.787Z [INFO] : Title is correct
+2026-06-03T10:11:24.790Z [INFO] : Test Ends
+2026-06-03T10:11:25.929Z [INFO] : Test Starts
+2026-06-03T10:11:28.185Z [INFO] : Navigated to login page
+2026-06-03T10:11:28.186Z [INFO] : Attempting login with valid credentials
+2026-06-03T10:11:30.464Z [INFO] : Login successful, navigated to account page
+2026-06-03T10:11:30.470Z [INFO] : Test Ends
+2026-06-03T10:11:31.214Z [INFO] : Test Starts
+2026-06-03T10:11:33.492Z [INFO] : Navigated to login page
+2026-06-03T10:11:33.493Z [INFO] : Attempting login with invalid credentials
+2026-06-03T10:11:34.790Z [INFO] : Login failed with invalid credentials
+2026-06-03T10:11:34.795Z [INFO] : Test Ends
+2026-06-03T10:11:35.713Z [INFO] : Test Starts
+2026-06-03T10:11:37.808Z [INFO] : Navigated to register page
+2026-06-03T10:11:37.949Z [INFO] : Entered first name
+2026-06-03T10:11:38.005Z [INFO] : Entered last name
+2026-06-03T10:11:38.053Z [INFO] : Entered email
+2026-06-03T10:11:38.103Z [INFO] : Entered telephone
+2026-06-03T10:11:38.148Z [INFO] : Entered password
+2026-06-03T10:11:38.178Z [INFO] : Entered confirm password
+2026-06-03T10:11:38.455Z [INFO] : Accepted privacy policy
+2026-06-03T10:11:39.421Z [INFO] : Clicked continue
+2026-06-03T10:11:39.554Z [INFO] : Registration successful, navigated to success page
+2026-06-03T10:11:39.556Z [INFO] : Test Ends
+2026-06-03T10:11:40.527Z [INFO] : Test Starts
+2026-06-03T10:11:42.398Z [INFO] : Navigated to register page
+2026-06-03T10:11:42.560Z [INFO] : Entered first name
+2026-06-03T10:11:42.625Z [INFO] : Entered last name
+2026-06-03T10:11:42.718Z [INFO] : Entered email
+2026-06-03T10:11:42.753Z [INFO] : Entered telephone
+2026-06-03T10:11:42.781Z [INFO] : Entered password
+2026-06-03T10:11:42.816Z [INFO] : Entered confirm password
+2026-06-03T10:11:42.907Z [INFO] : Selected yes for subscribe
+2026-06-03T10:11:43.169Z [INFO] : Accepted privacy policy
+2026-06-03T10:11:44.378Z [INFO] : Clicked continue
+2026-06-03T10:11:44.507Z [INFO] : Registration successful, navigated to success page
+2026-06-03T10:11:44.509Z [INFO] : Test Ends

@@ -1,0 +1,5 @@
+2026-06-03T09:06:17.440Z [INFO] : Test Starts
+2026-06-03T09:06:20.036Z [INFO] : Navigated to login page
+2026-06-03T09:06:20.037Z [INFO] : Attempting login with invalid credentials
+2026-06-03T09:06:22.707Z [INFO] : Login failed with invalid credentials
+2026-06-03T09:06:22.711Z [INFO] : Test Ends

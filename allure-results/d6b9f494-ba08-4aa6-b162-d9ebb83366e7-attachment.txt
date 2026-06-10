@@ -1,0 +1,13 @@
+2026-06-03T09:11:53.872Z [INFO] : Test Starts
+2026-06-03T09:11:55.704Z [INFO] : Navigated to register page
+2026-06-03T09:11:55.854Z [INFO] : Entered first name
+2026-06-03T09:11:55.920Z [INFO] : Entered last name
+2026-06-03T09:11:55.976Z [INFO] : Entered email
+2026-06-03T09:11:56.020Z [INFO] : Entered telephone
+2026-06-03T09:11:56.058Z [INFO] : Entered password
+2026-06-03T09:11:56.082Z [INFO] : Entered confirm password
+2026-06-03T09:11:56.185Z [INFO] : Selected yes for subscribe
+2026-06-03T09:11:56.516Z [INFO] : Accepted privacy policy
+2026-06-03T09:11:57.485Z [INFO] : Clicked continue
+2026-06-03T09:11:57.619Z [INFO] : Registration successful, navigated to success page
+2026-06-03T09:11:57.620Z [INFO] : Test Ends

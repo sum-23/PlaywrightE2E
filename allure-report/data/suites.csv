@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","5270","Register with all data","chromium","2026-06-03","passed","2026-06-03","Check registration functionality","register.spec.js","",""
+"","7590","Login with valid credentials","chromium","2026-06-03","passed","2026-06-03","Check login functionality","login.spec.js","",""
+"","2344","Check page title","chromium","2026-06-03","passed","2026-06-03","Check base functionality","base.spec.js","",""
+"","4115","Login with invalid credentials","chromium","2026-06-03","passed","2026-06-03","Check login functionality","login.spec.js","",""
+"","3128","Check page url","chromium","2026-06-03","passed","2026-06-03","Check base functionality","base.spec.js","",""
+"","7392","Register with mandatory data","chromium","2026-06-03","passed","2026-06-03","Check registration functionality","register.spec.js","",""
